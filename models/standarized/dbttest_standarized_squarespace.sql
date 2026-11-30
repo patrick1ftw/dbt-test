@@ -24,4 +24,5 @@ SELECT
   Channel_Name AS source_platform,
   SAFE.PARSE_TIMESTAMP('%Y-%m-%d %H:%M:%E*S %z', Paid_at) AS donated_at,
   _ingested_at AS ingested_at
-FROM `weighty-flag-290219.raw_sources.raw_squarespace`;
+FROM {{ source('raw_sources', 'raw_squarespace') }}
+-- FROM `weighty-flag-290219.raw_sources.raw_squarespace`;
