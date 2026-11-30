@@ -30,5 +30,6 @@ SELECT
   SAFE.PARSE_TIMESTAMP('%Y-%m-%dT%H:%M:%SZ', Disbursement_Date) AS disbursed_at,
   SAFE.PARSE_TIMESTAMP('%Y-%m-%dT%H:%M:%SZ', Donation_Date) AS donated_at,
   _ingested_at AS ingested_at
-FROM `weighty-flag-290219.raw_sources.raw_benevity`
+  FROM {{ source('raw_sources', 'raw_benevity') }}
+-- FROM `weighty-flag-290219.raw_sources.raw_benevity`
 LIMIT 2000;
