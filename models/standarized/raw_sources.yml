@@ -1,0 +1,7 @@
+sources:
+  - name: raw_sources
+    tables:
+      - name: raw_benevity
+      - name: raw_squarespace
+      - name: raw_nfg
+      - name: raw_paypal_giving_fund 
